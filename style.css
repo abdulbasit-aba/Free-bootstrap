@@ -1,0 +1,255 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    height: 15vh;
+}
+
+#glass {
+    border-left: 5rem !important;
+    border-right: 5rem !important;
+    border-color: grey !important;
+}
+
+#hero {
+    height: 100vh;
+    background-image: url("https://images.pexels.com/photos/9411653/pexels-photo-9411653.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#hero-left {
+    background-color: #fff;
+    clip-path: polygon(100% 51%, 65% 100%, 0 100%, 0 0, 66% 1%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#hero-left button {
+    background-color: rgb(3, 3, 153);
+}
+
+
+
+#oi {
+    background-color: rgba(0, 0, 255, 0.048);
+}
+
+#oi h1 {
+    color: rgb(3, 3, 153);
+    font-weight: bold;
+}
+
+#oi button {
+    border-color: rgb(3, 3, 153);
+}
+
+#basit {
+    color: rgb(3, 3, 153);
+}
+
+#abdul {
+    color: grey;
+}
+
+#atif {
+clip-path: polygon(40% 0, 100% 0%, 100% 100%, 40% 100%, 8% 50%);
+}
+
+#about span hr {
+    height: 0.01rem !important;
+    width: 3rem !important;
+    color: rgb(73, 7, 255);
+    padding: 0.1rem;
+}
+
+#about h1 {
+    font-weight: bold;
+}
+
+#about button {
+    background-color: rgb(3, 3, 153);
+}
+
+#about anup {
+    border-left: 4rem;
+    border-color: gray;
+}
+
+#sunny i {
+    height: 5rem;
+    width: 5rem;
+    background-color: blue;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+
+}
+
+#raj {
+    background-color: #eceaeace;
+}
+
+.raj {
+    clip-path: polygon(24% 24%, 100% 0, 73% 69%, 0% 100%);
+}
+
+#services span hr {
+    height: 0.01rem !important;
+    width: 3rem !important;
+    color: rgb(73, 7, 255);
+    padding: 0.1rem;
+}
+
+#services img {
+    border-radius: 1rem;
+    border-color: rgb(73, 7, 255) !important;
+
+}
+
+#services button {
+    background-color: rgb(73, 7, 255);
+    border-radius: 1rem;
+}
+
+#clients span hr {
+    height: 0.01rem !important;
+    width: 3rem !important;
+    color: rgb(73, 7, 255);
+    padding: 0.1rem;
+}
+
+
+#clients {
+    background-color: #eceaeace;
+}
+
+.anup {
+    border-left: 5rem !important;
+    border-right: 5rem !important;
+    border-color: black !important;
+}
+
+#bawa img{
+height: 18rem;
+width: 25rem;
+}
+
+#ask span hr{
+     height: 0.01rem !important;
+    width: 3rem !important;
+    color: rgb(73, 7, 255);
+    padding: 0.1rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#product span hr{
+     height: 0.01rem !important;
+    width: 3rem !important;
+    color: rgb(73, 7, 255);
+    padding: 0.1rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#product{
+    background:gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+#product button{
+    background-color: rgb(73, 7, 255) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card h6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 5rem;
+background-color: rgb(241, 0, 0);
+color: white;
+}
+
+.card img{
+    height: 15rem;
+}
+
+.hurain span{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.g{
+     color: gray;
+}
+
+.icon span hr{
+    height: 0.1rem;
+    width: 30vh;
+    background: #000;;
+}
+
+.icon span{
+color: gainsboro;
+}
+
+.icon h2{
+    padding-left: 5rem !important;
+}
+
+.icon p{
+    height: 2rem;
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    align-items: center;
+}
+
+.upper{
+    background: #000;
+}
+
+.lower{
+    background-color: #000;
+    height: 100vh;
+}
+
+.lower h1{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    flex-direction: column;
+    padding:15rem;
+}
+
+.lower span{
+    color: gray;
+    font-weight: bold;
+}
+
+
+
